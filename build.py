@@ -520,6 +520,46 @@ html = f'''<!DOCTYPE html>
       margin-bottom: 0.75rem;
     }}
 
+    /* Reference links (YouTube etc.) */
+    .reference-link {{
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(255,255,255,0.7);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      padding: 0.6rem 0.85rem;
+      margin: 0.5rem 0;
+      font-size: 0.88rem;
+      flex-wrap: wrap;
+    }}
+    .reference-link .ref-arrow {{
+      color: var(--gold);
+      font-size: 1rem;
+      flex-shrink: 0;
+    }}
+    .reference-link .ref-label {{
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 700;
+      color: var(--brown-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-size: 0.78rem;
+      flex-shrink: 0;
+    }}
+    .reference-link a {{
+      color: var(--brown-medium);
+      text-decoration: none;
+      word-break: break-all;
+      transition: color var(--transition);
+      border-bottom: 1px solid var(--gold-light);
+      padding-bottom: 1px;
+    }}
+    .reference-link a:hover {{
+      color: var(--gold-dark);
+      border-bottom-color: var(--gold-dark);
+    }}
+
     /* Campaign highlight */
     .campaign-highlight {{
       background: linear-gradient(135deg, rgba(74,44,23,0.03), rgba(201,168,76,0.06));

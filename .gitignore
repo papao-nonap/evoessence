@@ -1,0 +1,19 @@
+# Build artifacts
+build.py
+section-campanhas.html
+section-eventos.html
+section-embaixadores.html
+section-investimentos.html
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Vercel
+.vercel/
